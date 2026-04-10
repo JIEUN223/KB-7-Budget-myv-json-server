@@ -1,0 +1,13 @@
+{
+  "name": "kb-7-budget-myv-json-server",
+  "version": "1.0.0",
+  "description": "JSON Server for Budget App",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port $PORT --host 0.0.0.0"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "license": "ISC"
+}
